@@ -55,39 +55,16 @@ A Verilog-based 8-bit Linear Feedback Shift Register that generates deterministi
 
 🔗 [View Repository](https://github.com/Sreesundar/8bit-PRNG-using-LFSR)
 
-### 2. CMOS VLSI Design
+### 2. S.C.O.U.T. — Strategic Clash Operations & Upgrade Tactician
 
-A collection of CMOS transistor-level circuit designs and Verilog-based digital circuit experiments.
+A multi-agent AI war room for Clash of Clans, combining screenshot-based threat analysis, battle strategy planning, upgrade recommendations and reviewer verification.
 
-- CMOS Inverter and AOI21 Complex Gate.
-- 2:1 Multiplexer and D Latch.
-- 6T SRAM Cell and Full Adder.
-- Ripple Carry Adder, Booth Multiplier and LFSR.
-- Synopsys Custom Compiler, PrimeWave and VCS.
+- AI-powered base scouting and threat analysis.
+- Battle tactics with army composition, entry, funneling and spell timing.
+- Critic and Chief Reviewer agents to evaluate strategy and flag risks.
+- Upgrade and economy planning with a human-in-the-loop approach.
 
-🔗 [View Repository](https://github.com/Sreesundar/EC1538-CMOS-VLSI-Design)
-
-### 3. Microprocessors and Microcontrollers
-
-Hands-on laboratory experiments involving microprocessors, microcontrollers and embedded systems.
-
-- Intel 8086 Assembly Programming.
-- 8051 Microcontroller Programming.
-- STM32 HAL and GPIO.
-- Peripheral interfacing and digital control.
-
-🔗 [View Repository](https://github.com/Sreesundar/19EC408_MPMC)
-
-### 4. Advanced C Programming
-
-A structured collection of C programming exercises and data structures.
-
-- Structures and File Handling.
-- Arrays, Functions and Strings.
-- Stacks and Queues.
-- Singly and Doubly Linked Lists.
-
-🔗 [View Repository](https://github.com/Sreesundar/19AI305_Advanced-C-Programming)
+🔗 [View Repository](https://github.com/Sreesundar/scout) · [Live App](https://scout-quorum.streamlit.app)
 
 ---
 
@@ -122,4 +99,10 @@ A structured collection of C programming exercises and data structures.
 
 ---
 
+<p align="center">
+  <i>"Engineering is not just about understanding how things work, but discovering how to make them work better."</i>
+</p>
 
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
