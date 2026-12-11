@@ -122,10 +122,4 @@ A structured collection of C programming exercises and data structures.
 
 ---
 
-<p align="center">
-  <i>"Engineering is not just about understanding how things work, but discovering how to make them work better."</i>
-</p>
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
