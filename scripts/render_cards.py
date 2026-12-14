@@ -16,7 +16,7 @@ OUT = ROOT / "cards"
 DATA = ROOT / "data" / "contributions.json"
 STATIC = os.getenv("STATIC", "0") == "1"
 BG, PANEL, GRID, BLUE, CYAN, WHITE, MUTED = "#071522", "#0B2031", "#17364A", "#55B8FF", "#7DE3F5", "#E7F4FC", "#8BA9BC"
-FONT_URL = "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono%5Bwght%5D.ttf"
+FONT_URL = "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n5ig.ttf"
 
 def font_data():
     cache = ROOT / ".cache" / "IBM-Plex-Mono.ttf"
@@ -96,6 +96,8 @@ def activity_stats(days):
 
 def main():
     OUT.mkdir(exist_ok=True)
+    stale = OUT / "links.svg"
+    if stale.exists(): stale.unlink()
     days = normalized_days(load_data())
     streak, active, busiest = activity_stats(days)
     monthly = defaultdict(int)
