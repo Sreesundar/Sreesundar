@@ -120,16 +120,14 @@ def main():
       <text x="940" y="65" text-anchor="end" class="label">SEC / INDIA</text>'''))
 
     tiles = [
-      ("GITHUB","Explore code","https://github.com/Sreesundar"),
-      ("FLAGSHIP","SCOUT project","https://github.com/Sreesundar/scout"),
-      ("REPOSITORIES","All builds","https://github.com/Sreesundar?tab=repositories")]
-    inner = ""
-    for i,(tag,desc,url) in enumerate(tiles):
-        x = 55 + i*305
-        inner += f'''<a xlink:href="{url}"><rect x="{x}" y="48" width="285" height="104" rx="12" fill="{PANEL}" stroke="{BLUE}" stroke-width="1.5"/>
-        <text x="{x+20}" y="85" class="label">{tag}</text><text x="{x+20}" y="122" class="title" font-size="21">{desc}</text>
-        <path d="M{x+245} 68l15 0 0 15m-15 -15l-15 15" fill="none" stroke="{CYAN}" stroke-width="2"/></a>'''
-    save("links.svg", card_shell("Profile links", 200, .45, inner))
+      ("github.svg","GITHUB","Explore code","https://github.com/Sreesundar"),
+      ("scout-link.svg","FLAGSHIP","SCOUT project","https://github.com/Sreesundar/scout"),
+      ("repositories.svg","REPOSITORIES","All builds","https://github.com/Sreesundar?tab=repositories")]
+    for i,(filename,tag,desc,url) in enumerate(tiles):
+        inner = f\'''<a xlink:href="{url}"><rect x="40" y="35" width="920" height="110" rx="12" fill="{PANEL}" stroke="{BLUE}" stroke-width="2"/>
+        <text x="70" y="75" class="label">{tag}</text><text x="70" y="120" class="title" font-size="25">{desc}</text>
+        <path d="M900 58h20v20m-20 -20l-20 20" fill="none" stroke="{CYAN}" stroke-width="2"/></a>\'''
+        save(filename, card_shell(tag, 180, .45+i*.2, inner))
 
     bars = ""
     for i,(label,val) in enumerate(zip(month_keys,values)):
