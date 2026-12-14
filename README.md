@@ -3,7 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="cards/links.svg" alt="Profile links" width="100%">
+  <a href="https://github.com/Sreesundar"><img src="cards/github.svg" alt="Explore code" width="32.5%"></a>
+  <a href="https://github.com/Sreesundar/scout"><img src="cards/scout-link.svg" alt="SCOUT project" width="32.5%"></a>
+  <a href="https://github.com/Sreesundar?tab=repositories"><img src="cards/repositories.svg" alt="All repositories" width="32.5%"></a>
 </p>
 
 <p align="center">
