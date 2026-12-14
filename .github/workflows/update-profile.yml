@@ -10,6 +10,10 @@ on:
       - "data/contributions.json"
       - ".github/workflows/update-profile.yml"
 
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
