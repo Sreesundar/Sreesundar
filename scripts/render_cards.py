@@ -41,8 +41,9 @@ def svg_start(title, height, delay=0):
       @keyframes draw{{from{{stroke-dashoffset:900}}to{{stroke-dashoffset:0}}}}
       .card{{opacity:0;animation:rise .8s cubic-bezier(.2,.7,.2,1) {delay}s forwards}}
       .draw{{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.5s ease-out {delay + .35}s forwards}}
-      @media(prefers-reduced-motion:reduce){{*,*::before,*::after{{animation:none!important;transition:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}}}
+      @media(prefers-reduced-motion:reduce){{*,*::before,*::after{{animation:none!important;transition:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}} .smil{{display:none!important}}}}
     """
+    smil = "" if STATIC else f'<animate class="smil" attributeName="opacity" from="0" to="1" dur="0.8s" begin="{delay}s" fill="freeze"/>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" viewBox="0 0 1000 {height}" role="img" aria-label="{escape(title)}">
     <style>{face}
       text{{font-family:IBM,"SFMono-Regular",Consolas,monospace}} .title{{fill:{WHITE};font-size:28px;font-weight:700;letter-spacing:1px}}
@@ -56,7 +57,7 @@ def svg_start(title, height, delay=0):
       {''.join(f'<path d="M0 {y}H1000"/>' for y in range(40,height,40))}
     </g>
     <path d="M18 54V18H54M946 18H982V54M18 {height-54}V{height-18}H54M946 {height-18}H982V{height-54}" fill="none" stroke="{BLUE}" stroke-width="2"/>
-    <g class="card">'''
+    <g class="card">{smil}'''
 
 def svg_end():
     return "</g></svg>"
