@@ -126,9 +126,9 @@ def main():
       ("scout-link.svg","FLAGSHIP","SCOUT project","https://github.com/Sreesundar/scout"),
       ("repositories.svg","REPOSITORIES","All builds","https://github.com/Sreesundar?tab=repositories")]
     for i,(filename,tag,desc,url) in enumerate(tiles):
-        inner = f\'''<a xlink:href="{url}"><rect x="40" y="35" width="920" height="110" rx="12" fill="{PANEL}" stroke="{BLUE}" stroke-width="2"/>
+        inner = f'''<a xlink:href="{url}"><rect x="40" y="35" width="920" height="110" rx="12" fill="{PANEL}" stroke="{BLUE}" stroke-width="2"/>
         <text x="70" y="75" class="label">{tag}</text><text x="70" y="120" class="title" font-size="25">{desc}</text>
-        <path d="M900 58h20v20m-20 -20l-20 20" fill="none" stroke="{CYAN}" stroke-width="2"/></a>\'''
+        <path d="M900 58h20v20m-20 -20l-20 20" fill="none" stroke="{CYAN}" stroke-width="2"/></a>'''
         save(filename, card_shell(tag, 180, .45+i*.2, inner))
 
     bars = ""
