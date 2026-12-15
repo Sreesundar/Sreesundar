@@ -1,35 +1,110 @@
+# Hey, I'm Sreesundar! 👋
+
+### Electronics & Communication Engineering | VLSI | Embedded Systems
+
 <p align="center">
-  <img src="cards/hero.svg" alt="Sreesundar — ECE student working in VLSI, embedded systems and software" width="100%">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Exploring+the+World+of+VLSI+Design;Building+with+Verilog+HDL;Learning+Embedded+Systems;Turning+Ideas+into+Digital+Circuits" alt="Typing SVG" />
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Electronics and Communication Engineering student.
+- 🔬 Interested in **CMOS VLSI Design, RTL Design and Digital Electronics**.
+- 💻 Exploring **Verilog HDL, Embedded C and Microcontrollers**.
+- ⚡ Working with Synopsys design and simulation tools.
+- 🧠 Constantly learning, building and experimenting with technology.
+- 🎯 Aspiring to build a career in the semiconductor and VLSI industry.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python" alt="C and Python" />
+</p>
+
+### Hardware Description & Embedded Systems
+<p>
+  <img src="https://img.shields.io/badge/Verilog-RTL%20Design-blue?style=for-the-badge" alt="Verilog RTL Design" />
+  <img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge" alt="Embedded C" />
+  <img src="https://img.shields.io/badge/STM32-Microcontrollers-03234B?style=for-the-badge" alt="STM32" />
+</p>
+
+### EDA & Development Tools
+<p>
+  <img src="https://img.shields.io/badge/Synopsys-VCS-CC0000?style=for-the-badge" alt="Synopsys VCS" />
+  <img src="https://img.shields.io/badge/Synopsys-Custom%20Compiler-CC0000?style=for-the-badge" alt="Synopsys Custom Compiler" />
+  <img src="https://img.shields.io/badge/Git-GitHub-F05032?style=for-the-badge&logo=github" alt="Git and GitHub" />
+</p>
+
+---
+
+## 💡 Featured Projects
+
+### 1. 8-Bit Pseudo-Random Number Generator Using LFSR
+
+A Verilog-based 8-bit Linear Feedback Shift Register that generates deterministic pseudo-random sequences.
+
+- RTL design using Verilog HDL.
+- XOR-based feedback architecture.
+- Functional simulation using Synopsys VCS.
+- Waveform verification using Synopsys DVE.
+
+🔗 [View Repository](https://github.com/Sreesundar/8bit-PRNG-using-LFSR)
+
+### 2. S.C.O.U.T. — Strategic Clash Operations & Upgrade Tactician
+
+A multi-agent AI war room for Clash of Clans, combining village intelligence, strategy planning and upgrade recommendations.
+
+- AI-assisted village and base analysis.
+- Strategic battle planning and war scheduling.
+- Upgrade and economy management.
+- Multi-agent workflow with reviewer verification.
+
+🔗 [View Repository](https://github.com/Sreesundar/scout)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sreesundar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sreesundar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sreesundar"><img src="cards/github.svg" alt="Explore code" width="32.5%"></a>
-  <a href="https://github.com/Sreesundar/scout"><img src="cards/scout-link.svg" alt="SCOUT project" width="32.5%"></a>
-  <a href="https://github.com/Sreesundar?tab=repositories"><img src="cards/repositories.svg" alt="All repositories" width="32.5%"></a>
+  <img src="https://streak-stats.demolab.com?user=Sreesundar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <a href="https://github.com/Sreesundar">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sreesundar&theme=tokyo-night&hide_border=true" alt="Sreesundar's GitHub Contribution Activity Graph" width="100%" />
+  </a>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Sreesundar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Engineering is not just about understanding how things work, but discovering how to make them work better."</i>
 </p>
 
 <p align="center">
-  <img src="cards/activity.svg" alt="Monthly contribution activity, streak, active days and busiest day" width="100%">
+  ⭐ Thanks for visiting my profile!
 </p>
-
-<p align="center">
-  <img src="cards/scout.svg" alt="Featured project: Scout" width="100%">
-</p>
-
-<p align="center">
-  <img src="cards/8bit-PRNG-using-LFSR.svg" alt="Featured project: 8-bit LFSR PRNG" width="100%">
-</p>
-
-<p align="center">
-  <img src="cards/19EC408_MPMC.svg" alt="Featured project: MPMC" width="100%">
-</p>
-
-<p align="center">
-  <img src="cards/EC1538-CMOS-VLSI-Design.svg" alt="Featured project: CMOS VLSI Design" width="100%">
-</p>
-
-<p align="center">
-  <img src="cards/contributions.svg" alt="GitHub contribution graph in blueprint blue" width="100%">
-</p>
-
-<sub align="center">Blueprint CAD · SVG cards generated from contribution data · reduced-motion friendly</sub>
