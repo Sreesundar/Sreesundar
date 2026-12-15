@@ -1,4 +1,5 @@
 name: Refresh animated profile cards
+# Trigger a one-time refresh to rebuild the contribution SVG cards.
 
 on:
   schedule:
