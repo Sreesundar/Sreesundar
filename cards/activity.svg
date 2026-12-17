@@ -44,6 +44,6 @@
         <text x="900" y="199" text-anchor="middle" class="label" font-size="11">Dec</text>
         <text x="900" y="75.0" text-anchor="middle" fill="#7DE3F5" font-size="11">95</text>
       <path d="M58 180H940" stroke="#17364A" stroke-width="2"/>
-      <text x="60" y="238" class="title" font-size="24">2</text><text x="60" y="257" class="label">CURRENT STREAK</text>
+      <text x="60" y="238" class="title" font-size="24">0</text><text x="60" y="257" class="label">CURRENT STREAK</text>
       <text x="370" y="238" class="title" font-size="24">23</text><text x="370" y="257" class="label">ACTIVE DAYS / 365</text>
       <text x="680" y="238" class="title" font-size="24">10 Dec · 24</text><text x="680" y="257" class="label">BUSIEST DAY</text></g></svg>
